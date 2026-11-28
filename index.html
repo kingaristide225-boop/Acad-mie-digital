@@ -76,20 +76,21 @@ section{padding:72px 0;border-top:1px solid var(--ligne2)}
 .thumb.vertical .play{top:50%}
 .embed.vertical{background:#000}
 /* Couverture image (vidéo 10 minutes) */
-.video.vertical.cover-img{aspect-ratio:1179/1589;max-width:320px;padding:0;gap:0;background:#fff;border:1px solid var(--or);justify-content:flex-start;align-items:stretch}
-.cover-img .ci-img{width:100%;height:100%;object-fit:cover;display:block}
-.cover-img .ci-over{position:absolute;left:7%;top:57%;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
-.cover-img .play{width:64px;height:64px}
-.cover-img .ci-tag{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:#fff;border:1px solid #E5E7EB;box-shadow:0 2px 8px rgba(0,0,0,.12);color:#111;font:700 13px var(--titre)}
-.cover-img .ci-tag svg{width:20px;height:14px}
+.video.vertical.cover-img{aspect-ratio:9/14;max-width:320px;padding:0;gap:0;background:#fff;border:1px solid var(--or);display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;text-align:left}
+.cover-img .ci-img{width:100%;height:auto;display:block;flex:none}
+.cover-img .ci-zone{flex:1;display:flex;align-items:center;justify-content:center;background:#fff}
+.cover-img .ci-over{display:flex;flex-direction:column;align-items:center;gap:14px}
+.cover-img .ci-tag{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;background:#fff;border:1px solid #E5E7EB;box-shadow:0 3px 10px rgba(0,0,0,.14);color:#111;font:700 16px var(--titre)}
+.cover-img .ci-tag svg{width:26px;height:18px}
+.cover-img .ci-band{flex:none;background:#0E2489;color:#fff;font:600 12.5px var(--texte);letter-spacing:.18em;padding:16px 18px 14px;clip-path:polygon(0 30%,100% 0,100% 100%,0 100%);padding-top:28px}
 /* Couverture verticale de la vidéo « opportunité » */
-.cover{justify-content:center;gap:14px;padding:26px 20px;background:radial-gradient(ellipse 120% 60% at 50% 0%,rgba(212,175,55,.28),transparent 60%),linear-gradient(180deg,#14141C 0%,#08080C 100%);border:1px solid var(--or)}
+.cover{justify-content:center;gap:12px;padding:26px 20px;background:radial-gradient(ellipse 120% 60% at 50% 0%,rgba(212,175,55,.28),transparent 60%),linear-gradient(180deg,#14141C 0%,#08080C 100%);border:1px solid var(--or)}
 .cover .cv-tag{position:absolute;top:14px;left:14px;padding:4px 10px;border-radius:999px;background:rgba(212,175,55,.15);border:1px solid var(--ligne);color:var(--or-clair);font:600 12.5px var(--titre)}
-.cover .cv-pic{width:104px;height:104px;border-radius:50%;object-fit:cover;border:3px solid var(--or);box-shadow:0 0 0 6px rgba(212,175,55,.12)}
+.cover .cv-pic{width:88px;height:88px;border-radius:50%;object-fit:cover;border:3px solid var(--or);box-shadow:0 0 0 6px rgba(212,175,55,.12)}
 .cover .cv-title{font:700 26px/1.15 var(--titre);color:#fff;max-width:200px}
 .cover .cv-title em{font-style:normal;color:var(--or)}
-.cover .play{width:72px;height:72px;margin:4px 0;box-shadow:0 0 0 10px rgba(212,175,55,.15)}
-.cover .play::after{border-left-width:22px;border-top-width:13px;border-bottom-width:13px;margin-left:6px}
+.cover .play,.cover-img .play{width:96px;height:96px;margin:4px 0;box-shadow:0 0 0 12px rgba(212,175,55,.15)}
+.cover .play::after,.cover-img .play::after{border-left-width:30px;border-top-width:18px;border-bottom-width:18px;margin-left:8px}
 .cover .cv-txt{font:600 15px var(--titre);color:#fff;max-width:210px}
 .cover .cv-sub{color:var(--gris);font-size:13px}
 .cover .cv-tag{display:inline-flex;align-items:center;gap:6px;background:rgba(0,0,0,.55);border-color:rgba(255,255,255,.18);color:#fff}
@@ -97,7 +98,7 @@ section{padding:72px 0;border-top:1px solid var(--ligne2)}
 /* Bouton qui flotte + doigt qui appuie */
 .cv-btn{position:relative;animation:cvFlot 2.4s ease-in-out infinite}
 .cv-btn .play{animation:cvAppui 2.4s ease-in-out infinite,cvOnde 2.4s ease-out infinite}
-.cv-hand{position:absolute;width:42px;height:42px;right:-16px;bottom:-24px;filter:drop-shadow(0 3px 6px rgba(0,0,0,.5));animation:cvDoigt 2.4s ease-in-out infinite;pointer-events:none}
+.cv-hand{position:absolute;width:52px;height:52px;right:-18px;bottom:-26px;filter:drop-shadow(0 3px 6px rgba(0,0,0,.5));animation:cvDoigt 2.4s ease-in-out infinite;pointer-events:none}
 @keyframes cvFlot{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 @keyframes cvDoigt{0%,35%{transform:translate(10px,12px);opacity:0}50%{transform:translate(0,0);opacity:1}58%{transform:translate(-4px,-5px) scale(.88)}66%{transform:translate(0,0) scale(1);opacity:1}85%,100%{transform:translate(10px,12px);opacity:0}}
 @keyframes cvAppui{0%,55%{transform:scale(1)}58%{transform:scale(.9)}64%,100%{transform:scale(1)}}
@@ -253,7 +254,7 @@ dialog.lgl[open]{display:flex;flex-direction:column}
 <section><div class="wrap etroit">
   <h2 class="titre">C’est quoi vendre des produits digitaux ?</h2>
   <p class="intro">Dans cette vidéo de 10 minutes, je t’explique tout de A à Z, avant que tu te lances.</p>
-  <a aria-label="Regarder la vidéo de 10 minutes (YouTube)" class="video vertical cover-img" data-link="lien_video_10_minutes" href="#" rel="noopener" target="_blank"><img class="ci-img" src="images/couverture-10min.jpg" alt="Comment fonctionne le business digital ? Pas besoin d’être développeur ni d’avoir beaucoup d’argent pour comprendre le principe." width="1179" height="1589"><div class="ci-over"><div class="cv-btn"><div class="play" aria-hidden="true"></div><svg class="cv-hand" viewBox="0 0 24 24" fill="none" stroke="#16120A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15V4a2 2 0 0 1 4 0v6a2 2 0 0 1 3-1.7A2 2 0 0 1 18 10z" fill="#fff"/></svg></div><span class="ci-tag"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 6l7 4-7 4z" fill="#fff"/></svg>Clique pour regarder</span></div></a>
+  <a aria-label="Regarder la vidéo de 10 minutes (YouTube)" class="video vertical cover-img" data-link="lien_video_10_minutes" href="#" rel="noopener" target="_blank"><img class="ci-img" src="images/couverture-10min.jpg" alt="Comment fonctionne le business digital ? Pas besoin d’être développeur ni d’avoir beaucoup d’argent pour comprendre le principe." width="1179" height="900"><div class="ci-zone"><div class="ci-over"><div class="cv-btn"><div class="play" aria-hidden="true"></div><svg class="cv-hand" viewBox="0 0 24 24" fill="none" stroke="#16120A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15V4a2 2 0 0 1 4 0v6a2 2 0 0 1 3-1.7A2 2 0 0 1 18 10z" fill="#fff"/></svg></div><span class="ci-tag"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 6l7 4-7 4z" fill="#fff"/></svg>Clique pour regarder</span></div></div><div class="ci-band">APPRENDRE ÉTAPE PAR ÉTAPE</div></a>
 </div></section>
 
 <section class="s2"><div class="wrap etroit">
