@@ -16,7 +16,7 @@ window.LIENS = {
   lien_paiement_2900: "https://academie-digital-07.mymaketou.shop/products/formation-complete-a-a-z-sur-la-vente-des-produits-digitaux-4/checkout",
 
   // Paiement de la formation à 10 000 F (tous les boutons de paiement du site)
-  lien_paiement_5900: "https://academie-digital-07.mymaketou.shop/products/formation-complete-a-a-z-sur-la-vente-des-produits-digitaux/checkout",
+  lien_paiement_5900: "https://vendifa.vercel.app/p/formation-complete-de-a-a-z",
 
 
   /* ---------------- VIDÉOS YOUTUBE ---------------- */
